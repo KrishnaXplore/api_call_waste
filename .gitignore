@@ -1,0 +1,12 @@
+# Dependencies
+# Ignore the node_modules folder, which is automatically generated
+# when you run `npm install`.
+/node_modules
+
+# Environment Variables
+# Ignore the .env file to protect your secret API URL.
+.env
+
+# Optional: Log files and system files
+npm-debug.log*
+.DS_Store
